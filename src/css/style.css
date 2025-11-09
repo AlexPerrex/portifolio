@@ -1,0 +1,270 @@
+body {
+    display: grid;
+    grid-template-areas:"cabecalho cabecalho cabecalho"
+                        "sobre-mim sobre-mim sobre-mim"
+                        "habilidades habilidades habilidades"
+                        "projetos projetos projetos"
+                        "contatos contatos contatos";
+                        overflow-x:hidden;
+}
+
+
+.cabecalho {
+    grid-area: cabecalho;
+    background-color: #10416c;
+    width: 100%;
+    height: 100%;
+}
+
+.cabecalho h1 {
+    color: #c4beb3;
+    font-size: 3rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+.cabecalho nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    font-size: 1rem;
+    color: #c4beb3;
+    padding-bottom: 1rem;
+}
+
+.cabecalho nav ul li {
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.cabecalho nav ul li:hover {
+    background-color: #c4beb3;
+    color: #10416c;
+    cursor: pointer;
+    box-shadow: 6px 6px 13px rgba(0, 0, 0, 0.3),
+    -6px -6px 13px rgba(255, 255, 255, 0.3);
+}
+
+.cabecalho nav ul li:active {
+    box-shadow: inset 6px 6px 13px rgba(0, 0, 0, 0.3),
+    inset -6px -6px 13px rgba(255, 255, 255, 0.3);
+}
+
+
+.sobre-mim {
+    grid-area: sobre-mim;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    height: 100vh;
+}
+
+.sobre-mim img {
+    width: 50vw;
+    height: 100%;
+    border-radius: 0 5px 5px 0;
+}
+
+.sobre-mim div {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    place-items: center;
+    height: 100%;
+    
+}
+
+.sobre-mim h2 {
+    font-size: 5rem;
+    line-height: 3rem;
+}
+
+.sobre-mim p {
+    font-size: 3rem;
+    font-weight: 400;
+    line-height: 3rem;
+}
+
+.habilidades {
+    grid-area: habilidades;
+    width: 100%;
+    height: 100vh;
+    background-color: #f5f5f5;
+}
+
+.habilidades h2{
+    font-size: 4rem;
+    text-align: center;
+    margin: 2rem;
+    padding-bottom: 10%;
+    
+}
+
+.habilidades ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.habilidades div {
+    display:grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 220px;
+    height: 220px;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.6),
+    0 12px 20px rgba(0, 0, 0, 0.5);
+}
+
+.habilidades p {
+    font-size: 0.8rem;
+    margin-top: 1rem;
+    text-align: center;
+    grid-column: 1 / span 3;
+}
+
+.habilidades i {
+    font-size: 3rem;
+    justify-self: center;
+    
+}
+
+.fa-html5 {
+    color: #e34c26;
+}
+.fa-css3-alt {
+    color: #264de4;
+}
+.fa-js-square {
+    color: #f0db4f;
+}
+.fa-react {
+    color: #61dbfb;
+}
+.fa-node-js {
+    color: #68a063;
+    grid-column: 3;
+}
+.fa-git-alt {
+    color: #f34f29;
+}
+.fa-github {
+    color: #000;
+    grid-column: 3;
+}
+.fa-database {
+    color: #f29111;
+    grid-column: 2;
+}
+
+.projetos {
+    grid-area: projetos;
+    width: 100%;
+    height: 100vh;
+}
+
+
+.projetos h2 {
+    font-size: 4rem;
+    text-align: center;
+    margin: 1rem;
+    width: 100%;
+}
+
+.projetos ul {
+    display: grid;
+    place-items: center;
+    grid-template-columns: repeat(auto-fit,  minmax(200px, 1fr));
+    gap: 10rem;
+    width: 100%;
+    height: 70%;
+} 
+
+.projetos li {
+    font-size: 1.5rem;
+    width: 90%;
+    height: 90%;
+    background-color: #f5f5f5;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.6),
+    0 12px 20px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+.projetos li:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.6),
+    0 24px 40px rgba(0, 0, 0, 0.5);
+}
+
+.projetos img {
+    width: 100%;
+    height: 40%;
+    margin-top: 1rem;
+    border-radius: 5px;
+}
+
+.contatos {
+    grid-area: contatos;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #10416c;
+    width: 100%;
+    height: 30vh;
+    
+}
+
+.contatos h2 {
+    color: #c4beb3;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.contatos p {
+    color: #000;
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    transition: all 0.3s ease;
+}
+
+.contatos p:hover {
+    background-color: #c4beb3;
+    color: #10416c;
+    cursor: pointer;
+    box-shadow: 6px 6px 13px rgba(0, 0, 0, 0.3),
+    -6px -6px 13px rgba(255, 255, 255, 0.3);
+}
+
+.contatos div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contatos div i {
+    font-size: 1.5rem;
+}
+
+.contatos div a {
+    color: #000;
+    margin: 0 1rem;
+    padding: 0.5rem 0.5rem;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.contatos div a:hover {
+    background-color: #c4beb3;
+    color: #10416c;
+    cursor: pointer;
+    box-shadow: 6px 6px 13px rgba(0, 0, 0, 0.3),
+    -6px -6px 13px rgba(255, 255, 255, 0.3);
+    
+}
